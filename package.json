@@ -1,0 +1,21 @@
+{
+  "name": "document-signature-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev:api": "node --watch api/src/server.js",
+    "start:api": "node api/src/server.js",
+    "dev:web": "vite --host 127.0.0.1",
+    "build:web": "vite build"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "vite": "^6.2.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {}
+}

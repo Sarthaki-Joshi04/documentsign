@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": "usr_9dbf06cf463488a1",
+      "name": "Sarthaki",
+      "email": "sarthakijoshi610@gmail.com",
+      "passwordHash": "09f7522d82f40090df6b6b2e7fe6f846:158c70e318a74cfe99652f2e85d9b68e8cabf6d4ee20bea4439a3aaab8a94c3c6fe6f88257f2271a3b94cb31a77861018ccfa710a78e1589b03dfd207bc45cc5",
+      "createdAt": "2026-05-05T09:03:26.850Z"
+    }
+  ],
+  "documents": [],
+  "signatures": [],
+  "audit": []
+}
